@@ -4,6 +4,14 @@ Research prototype developed for a master's thesis in Digital Humanities, focusi
 
 The application simulates an email client, allows users to identify and manage phishing attempts, records their decisions, and supports optional AI-generated conversations with simulated characters through the Anthropic API.
 
+## Online demo for recruiters
+
+A password-protected online demonstration is available through the GLAM project card on the [personal portfolio](https://davidepassariello.github.io/#glam-simulator).
+
+**Demo access password:** `test.prototipo`
+
+To request the direct hosted-demo URL, use the contact link in the portfolio project card. This password is published intentionally for this demonstration only; it is not an API key or a credential for the project's backend services.
+
 ## Contents
 
 - `src/`, `public/`: React and TypeScript frontend, assets and local scoring logic.
